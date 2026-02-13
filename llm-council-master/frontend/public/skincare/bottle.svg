@@ -1,0 +1,48 @@
+<svg width="420" height="540" viewBox="0 0 420 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b1b"/>
+      <stop offset="1" stop-color="#0b0b0b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="90" y1="90" x2="330" y2="520">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#f4eddc" stop-opacity="0.52"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(175 210) rotate(90) scale(260 140)">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.70"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="label" x1="120" y1="270" x2="300" y2="430">
+      <stop offset="0" stop-color="#2e6f5e" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#f0c06a" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft shadow -->
+  <ellipse cx="210" cy="510" rx="120" ry="18" fill="#101211" fill-opacity="0.10"/>
+
+  <!-- Cap -->
+  <path d="M156 70C156 53.431 169.431 40 186 40H234C250.569 40 264 53.431 264 70V110H156V70Z" fill="url(#cap)"/>
+  <path d="M170 40H250V32C250 23.163 242.837 16 234 16H186C177.163 16 170 23.163 170 32V40Z" fill="#141414"/>
+
+  <!-- Neck -->
+  <path d="M170 110H250V154C250 170.569 236.569 184 220 184H200C183.431 184 170 170.569 170 154V110Z" fill="#ffffff" fill-opacity="0.68"/>
+  <path d="M175 112H245V152C245 165.807 233.807 177 220 177H200C186.193 177 175 165.807 175 152V112Z" fill="#ffffff" fill-opacity="0.34"/>
+
+  <!-- Bottle -->
+  <path d="M124 188C124 167.013 141.013 150 162 150H258C278.987 150 296 167.013 296 188V466C296 493.614 273.614 516 246 516H174C146.386 516 124 493.614 124 466V188Z" fill="url(#glass)" stroke="#151515" stroke-opacity="0.10"/>
+  <path d="M144 206C144 190.536 156.536 178 172 178H248C263.464 178 276 190.536 276 206V458C276 479.539 258.539 497 237 497H183C161.461 497 144 479.539 144 458V206Z" fill="url(#shine)"/>
+
+  <!-- Label -->
+  <path d="M142 292C142 277.641 153.641 266 168 266H252C266.359 266 278 277.641 278 292V410C278 424.359 266.359 436 252 436H168C153.641 436 142 424.359 142 410V292Z" fill="url(#label)" stroke="#151515" stroke-opacity="0.10"/>
+  <path d="M164 304H256" stroke="#2e6f5e" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
+  <path d="M164 330H240" stroke="#151515" stroke-opacity="0.20" stroke-width="2" stroke-linecap="round"/>
+  <path d="M164 352H250" stroke="#151515" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round"/>
+  <path d="M164 386H222" stroke="#151515" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Brand mark -->
+  <circle cx="210" cy="370" r="16" fill="#2e6f5e" fill-opacity="0.18" stroke="#2e6f5e" stroke-opacity="0.30"/>
+  <path d="M206 372C214 360 218 360 214 372C210 384 206 384 206 372Z" fill="#2e6f5e" fill-opacity="0.55"/>
+</svg>
+
